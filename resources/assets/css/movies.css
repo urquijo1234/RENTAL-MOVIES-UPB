@@ -1,0 +1,309 @@
+.movies {
+  display: grid;
+  width: 90%;
+  margin: auto;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  grid-gap: 10px;
+  padding: 10px;
+}
+
+.movie {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  padding: 10px;
+  border-radius: 5px;
+  color: var(--text-color-light);
+  background: var(--main-color-gradient);
+}
+
+.movie-poster {
+  color: var(--main-color);
+}
+
+.movie-poster img {
+  width: 100px;
+  height: 150px;
+}
+
+.movie-poster img:hover {
+  cursor: pointer;
+}
+
+.movie-info {
+  margin-left: 10px;
+  padding: 10px;
+}
+
+.movie-info h2 {
+  margin: 0px;
+  padding: 0px;
+}
+
+.movie-info .text-info {
+  padding-right: 10px;
+  margin-bottom:10px;
+  height: 200px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.movie-info .text-info p {
+  margin: 0px;
+  padding: 0px;
+}
+
+.movie-btn-rental {
+  text-align: center;
+}
+
+.movie-btn-comment {
+  text-align: center;
+}
+
+
+
+.movie-poster ul {
+  list-style-type: square;
+  padding: 0px 20px;
+  margin: 0px;
+}
+
+.movie-poster ul li {
+  text-decoration-line: underline;
+  padding: 0px;
+  color: var(--main-color);
+}
+
+.movie-btn-rental button {
+  background: var(--main-color);
+  color: var(--text-color-light);
+  font-weight: bold;
+  font-size: medium;
+  border: none;
+  padding: 16px;
+  margin: 0px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.movie-btn-comment button {
+  background: var(--main-color);
+  color: var(--text-color-light);
+  font-weight: bold;
+  font-size: medium;
+  border: none;
+  padding: 16px;
+  margin: 0px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.movie-btn-rental button:hover {
+  background: var(--btn-hover);
+}
+
+.movie-btn-comment button:hover {
+  background: var(--btn-hover);
+}
+
+.movie-not-fount {
+  text-align: center;
+  color: var(--main-color);
+}
+
+.pagination {
+  display: flex;  
+  justify-content: right;
+  align-items: center;
+  margin: auto;  
+  padding: 5px;
+  width: 90%;
+}
+
+.pagination div {
+  padding: 10px;
+}
+
+.pagination .page {
+  padding: 15px;
+}
+
+.pagination button {
+  cursor: pointer;
+  border: none;
+  color: var(--main-color);  
+  padding: 0px;
+  margin: 0px;
+}
+
+.pagination button:hover {
+  color: var(--main-color-dark);  
+}
+
+@media screen and (max-width: 600px) {
+  .movies {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  .pagination {
+    justify-content: center;
+  }
+}
+
+/* GENRES MODULE STYLES - NEW CLASSES ONLY */
+.genres-page {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.genres-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: var(--main-color);
+}
+
+.genres-buttons-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: var(--bg-color-light);
+    border-radius: 10px;
+}
+
+.genres-btn {
+    padding: 10px 20px;
+    border: 2px solid var(--main-color);
+    background: var(--text-color-light);
+    color: var(--main-color);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.genres-btn:hover {
+    background: var(--main-color);
+    color: var(--text-color-light);
+    transform: translateY(-2px);
+}
+
+.genres-btn-active {
+    background: var(--main-color);
+    color: var(--text-color-light);
+}
+
+.genres-count {
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.genres-movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.genres-movie-card {
+    background: var(--text-color-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--border-color);
+}
+
+.genres-movie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.genres-movie-image {
+    height: 300px;
+    overflow: hidden;
+}
+
+.genres-movie-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.genres-movie-card:hover .genres-movie-image img {
+    transform: scale(1.05);
+}
+
+.genres-movie-info {
+    padding: 15px;
+}
+
+.genres-movie-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+    color: var(--text-color-dark);
+}
+
+.genres-movie-year {
+    color: var(--text-color-muted);
+    font-weight: 500;
+    margin: 0 0 10px 0;
+}
+
+.genres-movie-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.genres-tag {
+    background: var(--bg-color-light);
+    color: var(--text-color-dark);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid var(--border-color);
+}
+
+.genres-no-movies {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-color-muted);
+    grid-column: 1 / -1;
+    font-size: 1.1rem;
+}
+
+.genres-no-movies img {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .genres-movies-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 15px;
+    }
+    
+    .genres-buttons-container {
+        gap: 8px;
+    }
+    
+    .genres-btn {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+    
+    .genres-page {
+        padding: 10px;
+    }
+}

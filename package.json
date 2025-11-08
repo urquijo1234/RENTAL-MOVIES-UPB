@@ -1,0 +1,21 @@
+{
+  "name": "frontend-mvc-movies-viernes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "rm -rf ./build/js && tsc",
+    "dev": "tsc -w"
+  },
+  "keywords": [],
+  "author": "Joseph Urquijo",
+  "license": "ISC",
+  "key": "ctrl+e",
+  "command": "goToWord.find",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
